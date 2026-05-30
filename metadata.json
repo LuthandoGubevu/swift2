@@ -1,0 +1,6 @@
+{
+  "name": "KidGameFinder",
+  "description": "Discover safe, fun, and educational video game recommendations for children of all ages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
